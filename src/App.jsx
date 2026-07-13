@@ -24,15 +24,12 @@ const App = () => {
   }, [dispatch])
 return (
     !loading ? (
-        <div className="min-h-screen flex flex-wrap justify-center bg-gray-600">
-            <div className="w-full block bg">
-                <Header />
-                <main>
-              sdajfkjdfk
-                </main>
-                <Footer />
-            </div>
-
+        <div className="min-h-screen flex flex-col bg-gray-600">
+            <Header />
+            <main className="flex-grow">
+                <Outlet />
+            </main>
+            <Footer />
         </div>
     ): null
   )

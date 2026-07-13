@@ -71,7 +71,7 @@ const Signup = () => {
                     {...register("email", {
                         required: true,
                         validate: {
-                            matchPatern: (value) => /^[a-zA-Z ]+$/.test(value) || "Name must contain only letters and spaces"
+                            matchPatern: (value) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value) || "Email address must be valid"
                         }
                     })}
                     />
@@ -81,9 +81,6 @@ const Signup = () => {
                     type="password"
                     {...register("password", {
                         required: true,
-                        validate: {
-                            matchPatern: (value) => /^[a-zA-Z ]+$/.test(value) || "Name must contain only letters and spaces"
-                        }
                     })}
                     />
                     <Button type="submit" className="w-full">

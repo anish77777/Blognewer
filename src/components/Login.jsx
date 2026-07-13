@@ -74,9 +74,6 @@ const Login = () => {
                     type="password"
                     {...register("password", {
                         required: true,
-                        validate: {
-                            matchPatern: (value) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value) || "Password must be valid"
-                        }
                     })}
                     />
                     <Button type="submit" className="w-full">
